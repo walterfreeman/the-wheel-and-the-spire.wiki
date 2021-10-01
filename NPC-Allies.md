@@ -1,3 +1,5 @@
+Present during the Reconquest of Ptolus:
+
 [[Jevicca]], a human transmuter with the [[Inverted Pyramid]] with a glass arm, from Ptolus
 
 [[Elisabeth Firmaless]], half-elf Clr3 of Naamah / Abj3 / Mystic Theurge 5 / Knight of the Chord 2, matron of [[House Firmaless]] in Ptolus
