@@ -2,6 +2,6 @@ Pages we should create:
 
 [[PC's]]
 
-[NPC Allies]]
+[[NPC Allies]]
 
 [[Plot Summary]]
