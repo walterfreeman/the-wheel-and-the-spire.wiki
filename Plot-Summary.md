@@ -65,3 +65,4 @@ A skeleton of sessions spanning years:
 * The Avatar of Blood
 * The Final Battle
 * Sunrise
+![](https://gameplay.tips/uploads/posts/2021-01/1611039812_hades.jpg)
